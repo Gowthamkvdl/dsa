@@ -1,4 +1,4 @@
-# 🧠 DSA Problem-Solving Cheat Sheet (Java / TCS NQT / Prime)
+# 🧠 DSA Problem-Solving Cheat Sheet (Java)
 
 > A quick-reference guide to identify **which technique to use for which type of problem**.
 > Designed for **coding rounds, interviews, and fast recall**.
